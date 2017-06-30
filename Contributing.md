@@ -1,0 +1,1 @@
+Pull requests are not accepted to `master` branch. Please submit any pull requests for mainnet to `dev` branch.
